@@ -1,0 +1,1754 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2027 연말 워크숍 '함께 걷는 하루' | 우리 컴퍼니</title>
+    <meta
+      name="description"
+      content="온담컴퍼니 경영지원팀이 주최하는 2027 겨울 워크숍 '함께 걷는 하루' 사내 안내 페이지입니다."
+    />
+    <meta property="og:title" content="2027 연말 워크숍 '함께 걷는 하루' | 우리컴퍼니" />
+    <meta
+      property="og:description"
+      content="온담컴퍼니 경영지원팀이 주최하는 2027 겨울 연말 연시 워크숍 '함께 걷는 하루' 사내 안내 페이지입니다."
+    />
+    <meta property="og:type" content="website" />
+    <style>
+      :root {
+        --bg-canvas: #fbf8f1;
+        --bg-surface: #fffdf8;
+        --bg-ivory-alt: #f2ece0;
+        --bg-deep: #072b44;
+        --bg-hero: linear-gradient(135deg, #072b44 0%, #0b4d66 50%, #0c634c 100%);
+        --bg-cobalt-green: linear-gradient(135deg, #072b44 0%, #0b4d66 50%, #0c634c 100%);
+        --btn-gradient: linear-gradient(135deg, #0b5d8f 0%, #0e7a5c 100%);
+        --btn-gradient-hover: linear-gradient(135deg, #084b75 0%, #0a6148 100%);
+        --text-primary: #093654;
+        --text-secondary: #1d4257;
+        --text-muted: #456270;
+        --text-on-dark: #fbf8f1;
+        --text-on-dark-muted: #dceef2;
+        --blue-vivid: #0d649e;
+        --blue-sky: #93c5fd;
+        --green-deep: #0c664c;
+        --green-vivid: #108a64;
+        --green-mint: #86efac;
+        --border-hairline: rgba(9, 54, 84, 0.14);
+        --border-subtle: rgba(13, 100, 158, 0.24);
+        --border-strong: rgba(9, 54, 84, 0.34);
+        --border-on-dark: rgba(251, 248, 241, 0.22);
+        --header-height: 60px;
+        --radius-btn: 6px;
+        --radius-card: 10px;
+        --shadow-fluent: 0 3px 10px rgba(7, 43, 68, 0.07), 0 1px 3px rgba(7, 43, 68, 0.05);
+        --shadow-fluent-hover: 0 10px 24px rgba(7, 43, 68, 0.12), 0 2px 6px rgba(12, 99, 76, 0.08);
+        --shadow-btn: 0 4px 12px rgba(11, 93, 143, 0.22);
+        --shadow-btn-hover: 0 6px 18px rgba(11, 93, 143, 0.32);
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        -webkit-text-size-adjust: 100%;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+
+      body {
+        margin: 0;
+        font-family: "Segoe UI", "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+        font-size: 16px;
+        line-height: 1.65;
+        color: var(--text-primary);
+        background-color: var(--bg-canvas);
+        font-feature-settings: "tnum" 1;
+        font-variant-numeric: tabular-nums;
+        word-break: keep-all;
+        overflow-wrap: break-word;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      button {
+        font-family: inherit;
+        cursor: pointer;
+      }
+
+      :focus-visible {
+        outline: 2px dashed var(--blue-vivid);
+        outline-offset: 3px;
+      }
+
+      .hero :focus-visible,
+      .contact-panel :focus-visible,
+      .site-footer :focus-visible {
+        outline: 2px dashed var(--green-mint);
+        outline-offset: 3px;
+      }
+
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
+
+      .skip-link {
+        position: absolute;
+        top: -100px;
+        left: 16px;
+        z-index: 100;
+        padding: 10px 16px;
+        background: var(--btn-gradient);
+        color: #ffffff;
+        font-size: 14px;
+        font-weight: 600;
+        border-radius: var(--radius-btn);
+      }
+
+      .skip-link:focus {
+        top: 12px;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 1160px;
+        margin: 0 auto;
+        padding-left: 24px;
+        padding-right: 24px;
+      }
+
+      /* 상단 고정 내비게이션 (아이보리 바 + 블루·그린 포인트) */
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        height: var(--header-height);
+        background-color: rgba(251, 248, 241, 0.94);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--border-hairline);
+      }
+
+      .header-inner {
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+      }
+
+      .brand {
+        font-size: 17px;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        color: var(--text-primary);
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+
+      .desktop-nav {
+        display: none;
+        align-items: center;
+        gap: 18px;
+      }
+
+      .nav-link {
+        position: relative;
+        font-size: 14px;
+        font-weight: 600;
+        color: var(--text-secondary);
+        white-space: nowrap;
+        flex-shrink: 0;
+        padding: 8px 2px;
+        transition: color 140ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .nav-link::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 2px;
+        height: 2px;
+        background: linear-gradient(90deg, var(--blue-vivid), var(--green-vivid));
+        transform: scaleX(0);
+        transform-origin: left center;
+        transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .nav-link:hover,
+      .nav-link.is-active {
+        color: var(--green-deep);
+      }
+
+      .nav-link.is-active {
+        font-weight: 700;
+        color: var(--blue-vivid);
+      }
+
+      .nav-link:hover::after,
+      .nav-link.is-active::after {
+        transform: scaleX(1);
+      }
+
+      .header-action-wrap {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        flex-shrink: 0;
+      }
+
+      .header-cta {
+        display: none;
+        align-items: center;
+        justify-content: center;
+        min-height: 38px;
+        padding: 8px 16px;
+        font-size: 14px;
+        font-weight: 600;
+        color: #ffffff;
+        background: var(--btn-gradient);
+        border-radius: var(--radius-btn);
+        box-shadow: var(--shadow-btn);
+        white-space: nowrap;
+        flex-shrink: 0;
+        transition: filter 140ms cubic-bezier(0.16, 1, 0.3, 1),
+          box-shadow 140ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .header-cta:hover {
+        background: var(--btn-gradient-hover);
+        box-shadow: var(--shadow-btn-hover);
+      }
+
+      .mobile-menu-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 44px;
+        min-height: 44px;
+        padding: 8px 14px;
+        border: 1px solid var(--border-subtle);
+        border-radius: var(--radius-btn);
+        background: linear-gradient(135deg, #fffdf8 0%, #eaf3f6 100%);
+        color: var(--text-primary);
+        font-size: 14px;
+        font-weight: 700;
+        white-space: nowrap;
+        transition: border-color 140ms ease, background 140ms ease;
+      }
+
+      .mobile-menu-btn:hover {
+        border-color: var(--blue-vivid);
+        background: linear-gradient(135deg, #f2ede2 0%, #dceef4 100%);
+      }
+
+      .mobile-drawer {
+        display: none;
+        position: fixed;
+        top: var(--header-height);
+        left: 0;
+        right: 0;
+        z-index: 45;
+        background-color: var(--bg-surface);
+        border-bottom: 1px solid var(--border-hairline);
+        box-shadow: 0 10px 28px rgba(7, 43, 68, 0.14);
+        padding: 12px 24px 20px;
+      }
+
+      .mobile-drawer.is-open {
+        display: block;
+      }
+
+      .mobile-drawer-list {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+      }
+
+      .mobile-drawer-link {
+        display: flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 10px 14px;
+        font-size: 15px;
+        font-weight: 600;
+        color: var(--text-primary);
+        border-radius: var(--radius-btn);
+        transition: background 140ms ease, color 140ms ease;
+      }
+
+      .mobile-drawer-link:hover,
+      .mobile-drawer-link.is-active {
+        background: linear-gradient(135deg, #e6f2f8 0%, #e4f4ee 100%);
+        color: var(--blue-vivid);
+      }
+
+      @media (min-width: 768px) {
+        .desktop-nav {
+          display: flex;
+        }
+        .header-cta {
+          display: inline-flex;
+        }
+        .mobile-menu-btn {
+          display: none;
+        }
+        .mobile-drawer {
+          display: none !important;
+        }
+      }
+
+      @media (min-width: 960px) {
+        .header-inner {
+          gap: 32px;
+        }
+        .desktop-nav {
+          gap: 24px;
+        }
+      }
+
+      /* 섹션 공통 */
+      section {
+        scroll-margin-top: calc(var(--header-height) + 16px);
+      }
+
+      .section-block {
+        padding-top: 72px;
+        padding-bottom: 72px;
+        border-top: 1px solid var(--border-hairline);
+      }
+
+      .section-kicker {
+        margin: 0 0 10px;
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--green-deep);
+        letter-spacing: 0.02em;
+      }
+
+      .section-title {
+        margin: 0;
+        font-size: clamp(1.5rem, 2.5vw, 2.125rem);
+        font-weight: 700;
+        line-height: 1.28;
+        letter-spacing: -0.02em;
+        color: var(--text-primary);
+        text-wrap: balance;
+      }
+
+      /* 1. 첫 화면 (Hero - 딥 블루 & 그린 배경 + 아이보리 타이포) */
+      .hero {
+        padding-top: 56px;
+        padding-bottom: 64px;
+        background: var(--bg-hero);
+        color: var(--text-on-dark);
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 40px;
+        align-items: stretch;
+      }
+
+      .hero-copy {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .hero-meta-line {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        margin: 0 0 16px;
+        font-size: 14px;
+        font-weight: 600;
+        color: var(--green-mint);
+      }
+
+      .hero-title {
+        margin: 0 0 18px;
+        font-size: clamp(2.125rem, 4.2vw, 3.375rem);
+        font-weight: 700;
+        line-height: 1.2;
+        letter-spacing: -0.025em;
+        color: var(--text-on-dark);
+        text-wrap: balance;
+      }
+
+      .hero-title-sub {
+        display: block;
+        color: var(--blue-sky);
+        font-weight: 700;
+        margin-top: 4px;
+      }
+
+      .hero-lead {
+        margin: 0 0 32px;
+        max-width: 540px;
+        font-size: clamp(1rem, 1.35vw, 1.125rem);
+        line-height: 1.65;
+        color: var(--text-on-dark-muted);
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .btn-primary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 46px;
+        padding: 11px 24px;
+        font-size: 15px;
+        font-weight: 700;
+        color: #ffffff;
+        background: var(--btn-gradient);
+        border: 1px solid rgba(134, 239, 172, 0.36);
+        border-radius: var(--radius-btn);
+        box-shadow: var(--shadow-btn);
+        white-space: nowrap;
+        transition: background 150ms cubic-bezier(0.16, 1, 0.3, 1),
+          box-shadow 150ms cubic-bezier(0.16, 1, 0.3, 1),
+          transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .btn-primary:hover {
+        background: var(--btn-gradient-hover);
+        box-shadow: var(--shadow-btn-hover);
+      }
+
+      .btn-primary:active {
+        transform: translateY(1px);
+      }
+
+      .btn-secondary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 46px;
+        padding: 11px 22px;
+        font-size: 15px;
+        font-weight: 600;
+        color: var(--text-on-dark);
+        background: linear-gradient(135deg, rgba(251, 248, 241, 0.16) 0%, rgba(134, 239, 172, 0.14) 100%);
+        border: 1px solid rgba(251, 248, 241, 0.42);
+        border-radius: var(--radius-btn);
+        white-space: nowrap;
+        transition: background 150ms cubic-bezier(0.16, 1, 0.3, 1),
+          border-color 150ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .btn-secondary:hover {
+        background: linear-gradient(135deg, rgba(251, 248, 241, 0.25) 0%, rgba(134, 239, 172, 0.22) 100%);
+        border-color: rgba(251, 248, 241, 0.7);
+      }
+
+      /* 인라인 SVG 일러스트 패널 (아이보리 카드 + 블루·그린 그래픽) */
+      .hero-visual {
+        position: relative;
+        background-color: var(--bg-surface);
+        border: 1px solid rgba(251, 248, 241, 0.35);
+        border-radius: var(--radius-card);
+        box-shadow: 0 14px 36px rgba(4, 22, 36, 0.28);
+        overflow: hidden;
+        min-height: 240px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 20px;
+      }
+
+      .hero-visual-svg {
+        width: 100%;
+        height: 180px;
+        display: block;
+      }
+
+      .hero-visual-caption {
+        margin-top: 14px;
+        padding-top: 12px;
+        border-top: 1px solid var(--border-hairline);
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 8px 16px;
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--green-deep);
+      }
+
+      /* 첫 화면 하단 날짜·장소 요약 띠 (아이보리 카드) */
+      .hero-summary-strip {
+        margin-top: 36px;
+        background-color: var(--bg-surface);
+        border: 1px solid rgba(251, 248, 241, 0.4);
+        border-radius: var(--radius-card);
+        box-shadow: 0 10px 28px rgba(4, 22, 36, 0.2);
+        display: grid;
+        grid-template-columns: 1fr;
+      }
+
+      .hero-summary-item {
+        padding: 20px 24px;
+      }
+
+      .hero-summary-item + .hero-summary-item {
+        border-top: 1px solid var(--border-hairline);
+      }
+
+      .summary-label {
+        display: block;
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--blue-vivid);
+        margin-bottom: 6px;
+      }
+
+      .summary-value {
+        display: block;
+        font-size: 17px;
+        font-weight: 700;
+        color: var(--text-primary);
+      }
+
+      @media (min-width: 768px) {
+        .hero {
+          padding-top: 72px;
+          padding-bottom: 80px;
+        }
+        .hero-summary-strip {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .hero-summary-item + .hero-summary-item {
+          border-top: none;
+          border-left: 1px solid var(--border-hairline);
+        }
+      }
+
+      @media (min-width: 960px) {
+        .hero-grid {
+          grid-template-columns: 1.2fr 0.8fr;
+          gap: 48px;
+        }
+        .hero-visual-svg {
+          height: 220px;
+        }
+      }
+
+      /* 2. 행사 소개 (아이보리 캔버스) */
+      .about-layout {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
+      .about-prose {
+        margin: 0;
+        max-width: 68ch;
+        font-size: clamp(1.0625rem, 1.45vw, 1.1875rem);
+        line-height: 1.8;
+        color: var(--text-secondary);
+      }
+
+      @media (min-width: 900px) {
+        .about-layout {
+          grid-template-columns: 280px 1fr;
+          gap: 48px;
+          align-items: start;
+        }
+      }
+
+      /* 3. 핵심 정보 (샌드 아이보리 배경 + 블루·그린 탑 라인 카드) */
+      .details-section {
+        background-color: var(--bg-ivory-alt);
+      }
+
+      .details-header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 12px 24px;
+        margin-bottom: 32px;
+      }
+
+      .details-host-note {
+        margin: 0;
+        font-size: 14px;
+        font-weight: 700;
+        color: var(--blue-vivid);
+      }
+
+      .details-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .detail-card {
+        position: relative;
+        overflow: hidden;
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-card);
+        box-shadow: var(--shadow-fluent);
+        padding: 28px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 14px;
+        transition: box-shadow 160ms cubic-bezier(0.16, 1, 0.3, 1),
+          transform 160ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .detail-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 4px;
+        background: linear-gradient(90deg, var(--blue-vivid), var(--green-vivid));
+      }
+
+      .detail-card:hover {
+        box-shadow: var(--shadow-fluent-hover);
+        transform: translateY(-2px);
+      }
+
+      .detail-index {
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--green-deep);
+      }
+
+      .detail-card.is-blue .detail-index {
+        color: var(--blue-vivid);
+      }
+
+      .detail-label {
+        margin: 4px 0 0;
+        font-size: 15px;
+        font-weight: 600;
+        color: var(--text-muted);
+      }
+
+      .detail-value {
+        margin: 0;
+        font-size: clamp(1.1875rem, 1.5vw, 1.375rem);
+        font-weight: 700;
+        line-height: 1.45;
+        color: var(--text-primary);
+      }
+
+      @media (min-width: 768px) {
+        .details-grid {
+          grid-template-columns: repeat(3, 1fr);
+          gap: 24px;
+        }
+      }
+
+      /* 3-1. 하루 일정 (아이보리 캔버스 + 블루·그린 그라데이션 표 헤더) */
+      .schedule-section {
+        background-color: var(--bg-canvas);
+      }
+
+      .section-header-row {
+        margin-bottom: 28px;
+      }
+
+      .schedule-card {
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-card);
+        box-shadow: var(--shadow-fluent);
+        overflow: hidden;
+      }
+
+      .schedule-table {
+        width: 100%;
+        border-collapse: collapse;
+        text-align: left;
+      }
+
+      .schedule-table thead th {
+        padding: 16px 24px;
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--text-on-dark);
+        background: linear-gradient(90deg, #093654 0%, #0c664c 100%);
+      }
+
+      .schedule-table tbody td {
+        padding: 18px 24px;
+        font-size: 16px;
+        line-height: 1.5;
+        border-top: 1px solid var(--border-hairline);
+        vertical-align: top;
+      }
+
+      .schedule-table tbody tr:first-child td {
+        border-top: none;
+      }
+
+      .schedule-table tbody tr:nth-child(even) {
+        background-color: #f8f5ec;
+      }
+
+      .schedule-table tbody tr:hover {
+        background-color: #ebf5f4;
+      }
+
+      .schedule-time {
+        width: 112px;
+        font-weight: 700;
+        color: var(--blue-vivid);
+        white-space: nowrap;
+        font-variant-numeric: tabular-nums;
+      }
+
+      .schedule-content {
+        font-weight: 600;
+        color: var(--text-primary);
+      }
+
+      @media (min-width: 768px) {
+        .schedule-time {
+          width: 160px;
+        }
+      }
+
+      /* 3-2. 오시는 곳 (샌드 아이보리 배경) */
+      .location-section {
+        background-color: var(--bg-ivory-alt);
+      }
+
+      .location-card {
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-card);
+        box-shadow: var(--shadow-fluent);
+        padding: 32px;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 24px;
+        align-items: center;
+      }
+
+      .location-info-list {
+        margin: 0;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .location-row {
+        padding-top: 16px;
+        border-top: 1px solid var(--border-hairline);
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+      }
+
+      .location-row:first-child {
+        padding-top: 0;
+        border-top: none;
+      }
+
+      .location-dt {
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--green-deep);
+      }
+
+      .location-dd {
+        margin: 0;
+        font-size: 18px;
+        font-weight: 700;
+        color: var(--text-primary);
+      }
+
+      .location-dd.is-undecided {
+        color: var(--text-muted);
+      }
+
+      .location-actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+      }
+
+      @media (min-width: 768px) {
+        .location-card {
+          padding: 36px 40px;
+          grid-template-columns: 1fr auto;
+          gap: 40px;
+        }
+      }
+
+      /* 3-3. 챙겨 오세요 (체크 목록) */
+      .checklist-section {
+        background-color: var(--bg-canvas);
+      }
+
+      .checklist-header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 12px 24px;
+        margin-bottom: 28px;
+      }
+
+      .checklist-meta {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+      }
+
+      .checklist-status {
+        margin: 0;
+        font-size: 14px;
+        font-weight: 700;
+        color: var(--blue-vivid);
+        font-variant-numeric: tabular-nums;
+      }
+
+      .checklist-reset-btn {
+        padding: 8px 14px;
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--text-primary);
+        background: linear-gradient(135deg, #fffdf8 0%, #e7f3f2 100%);
+        border: 1px solid var(--border-subtle);
+        border-radius: var(--radius-btn);
+        white-space: nowrap;
+        transition: background 140ms ease, border-color 140ms ease;
+      }
+
+      .checklist-reset-btn:hover {
+        border-color: var(--blue-vivid);
+        background: linear-gradient(135deg, #f2ece0 0%, #d8ece8 100%);
+      }
+
+      .checklist-grid {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+
+      @media (min-width: 768px) {
+        .checklist-grid {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 16px;
+        }
+      }
+
+      .checklist-item {
+        margin: 0;
+      }
+
+      .checklist-label {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        min-height: 62px;
+        padding: 16px 20px;
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-card);
+        box-shadow: var(--shadow-fluent);
+        cursor: pointer;
+        user-select: none;
+        transition: background 150ms cubic-bezier(0.16, 1, 0.3, 1),
+          border-color 150ms cubic-bezier(0.16, 1, 0.3, 1),
+          box-shadow 150ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .checklist-label:hover {
+        background: linear-gradient(135deg, #fffdf8 0%, #eef6f6 100%);
+        border-color: var(--border-subtle);
+      }
+
+      .checklist-input {
+        position: absolute;
+        opacity: 0;
+        width: 1px;
+        height: 1px;
+        margin: 0;
+      }
+
+      .checklist-input:focus-visible + .checklist-left .checklist-box {
+        outline: 2px dashed var(--blue-vivid);
+        outline-offset: 3px;
+      }
+
+      .checklist-left {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+
+      .checklist-box {
+        width: 22px;
+        height: 22px;
+        flex-shrink: 0;
+        border-radius: 5px;
+        border: 1.5px solid var(--border-strong);
+        background-color: #ffffff;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        transition: background 150ms ease, border-color 150ms ease;
+      }
+
+      .checklist-check-icon {
+        width: 14px;
+        height: 14px;
+        opacity: 0;
+        transform: scale(0.75);
+        transition: opacity 140ms ease, transform 140ms ease;
+      }
+
+      .checklist-text {
+        font-size: 16px;
+        font-weight: 600;
+        color: var(--text-primary);
+        transition: color 140ms ease;
+      }
+
+      .checklist-state-tag {
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--text-muted);
+        white-space: nowrap;
+      }
+
+      .checklist-label.is-checked {
+        background: linear-gradient(135deg, #e7f3f9 0%, #e5f5ef 100%);
+        border-color: rgba(14, 122, 92, 0.35);
+      }
+
+      .checklist-label.is-checked .checklist-box {
+        background: var(--btn-gradient);
+        border-color: transparent;
+      }
+
+      .checklist-label.is-checked .checklist-check-icon {
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      .checklist-label.is-checked .checklist-text {
+        color: var(--text-secondary);
+        text-decoration: line-through;
+      }
+
+      .checklist-label.is-checked .checklist-state-tag {
+        color: var(--green-deep);
+        font-weight: 700;
+      }
+
+      /* 3-4. 신청 (샌드 아이보리 배경) */
+      .apply-section {
+        background-color: var(--bg-ivory-alt);
+      }
+
+      .apply-card {
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-card);
+        box-shadow: var(--shadow-fluent);
+        padding: 32px;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 24px;
+        align-items: center;
+      }
+
+      .apply-info {
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .apply-dt {
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--green-deep);
+      }
+
+      .apply-dd {
+        margin: 0;
+        font-size: 20px;
+        font-weight: 700;
+        color: var(--text-primary);
+      }
+
+      .apply-actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+      }
+
+      @media (min-width: 768px) {
+        .apply-card {
+          padding: 36px 40px;
+          grid-template-columns: 1fr auto;
+          gap: 40px;
+        }
+      }
+
+      /* 4. 문의 - 딥 블루 & 그린 그라데이션 배너 */
+      .contact-panel {
+        background: var(--bg-cobalt-green);
+        border-radius: var(--radius-card);
+        box-shadow: 0 12px 30px rgba(7, 43, 68, 0.22);
+        padding: 36px;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 28px;
+        color: var(--text-on-dark);
+      }
+
+      .contact-panel .section-kicker {
+        color: var(--green-mint);
+      }
+
+      .contact-panel .section-title {
+        color: var(--text-on-dark);
+      }
+
+      .contact-list {
+        margin: 0;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .contact-row {
+        padding-top: 16px;
+        border-top: 1px solid var(--border-on-dark);
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+      }
+
+      .contact-row:first-child {
+        padding-top: 0;
+        border-top: none;
+      }
+
+      .contact-dt {
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--blue-sky);
+      }
+
+      .contact-dd {
+        margin: 0;
+        font-size: 18px;
+        font-weight: 700;
+        color: var(--text-on-dark);
+      }
+
+      .contact-dd.is-undecided {
+        color: var(--text-on-dark-muted);
+      }
+
+      .contact-note {
+        margin: 14px 0 0;
+        font-size: 15px;
+        color: var(--text-on-dark-muted);
+        max-width: 56ch;
+      }
+
+      @media (min-width: 768px) {
+        .contact-panel {
+          padding: 44px;
+          grid-template-columns: 1.1fr 0.9fr;
+          gap: 48px;
+          align-items: center;
+        }
+        .contact-list {
+          border-left: 1px solid var(--border-on-dark);
+          padding-left: 40px;
+        }
+      }
+
+      /* 바닥글 (딥 마린 블루 푸터 + 아이보리·민트 텍스트) */
+      .site-footer {
+        border-top: 1px solid rgba(251, 248, 241, 0.16);
+        padding-top: 32px;
+        padding-bottom: 44px;
+        background-color: var(--bg-deep);
+        color: var(--text-on-dark-muted);
+      }
+
+      .footer-inner {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      .footer-top {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px 24px;
+      }
+
+      .footer-org {
+        margin: 0;
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--text-on-dark);
+      }
+
+      .footer-top-link {
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--green-mint);
+        padding: 6px 2px;
+        white-space: nowrap;
+      }
+
+      .footer-top-link:hover {
+        text-decoration: underline;
+        text-underline-offset: 4px;
+      }
+
+      .footer-notice {
+        margin: 0;
+        padding-top: 16px;
+        border-top: 1px solid var(--border-on-dark);
+        font-size: 12px;
+        color: #b7d2de;
+      }
+    </style>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main-content">본문으로 바로가기</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#hero" class="brand">온담컴퍼니</a>
+
+        <nav class="desktop-nav" aria-label="행사 안내 메뉴">
+          <a href="#hero" class="nav-link is-active">첫 화면</a>
+          <a href="#about" class="nav-link">행사 소개</a>
+          <a href="#details" class="nav-link">핵심 정보</a>
+          <a href="#schedule" class="nav-link">일정</a>
+          <a href="#location" class="nav-link">장소</a>
+          <a href="#checklist" class="nav-link">준비물</a>
+          <a href="#contact" class="nav-link">문의</a>
+        </nav>
+
+        <div class="header-action-wrap">
+          <a href="#details" class="header-cta">핵심 정보 보기</a>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobileMenuToggle"
+            aria-expanded="false"
+            aria-controls="mobileDrawer"
+          >
+            메뉴
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+        <nav aria-label="모바일 메뉴">
+          <ul class="mobile-drawer-list">
+            <li><a href="#hero" class="mobile-drawer-link is-active">첫 화면</a></li>
+            <li><a href="#about" class="mobile-drawer-link">행사 소개</a></li>
+            <li><a href="#details" class="mobile-drawer-link">핵심 정보</a></li>
+            <li><a href="#schedule" class="mobile-drawer-link">일정</a></li>
+            <li><a href="#location" class="mobile-drawer-link">장소</a></li>
+            <li><a href="#checklist" class="mobile-drawer-link">준비물</a></li>
+            <li><a href="#contact" class="mobile-drawer-link">문의</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- 1. 첫 화면 -->
+      <section id="hero" class="hero" aria-labelledby="hero-heading">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <p class="hero-meta-line">
+                <span>온담컴퍼니 경영지원팀</span>
+                <span aria-hidden="true">·</span>
+                <span>사내 행사 안내</span>
+              </p>
+
+              <h1 id="hero-heading" class="hero-title">
+                2027 겨울 워크숍
+                <span class="hero-title-sub">'함께 걷는 하루'</span>
+              </h1>
+
+              <p class="hero-lead">
+                온담컴퍼니 전 직원이 광교호수공원을 걸으며 함께 소통하는 겨울 사내 워크숍입니다.
+              </p>
+
+              <div class="hero-actions">
+                <a
+                  href="https://docs.google.com/forms/d/e/1FAIpQLSc2KhmOkITDcz5ftfnvTXWZRUVwsecpB2SB8OP1VPPDSm1xZA/viewform"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-primary"
+                >
+                  참석 신청하기
+                </a>
+                <a href="#details" class="btn-secondary">핵심 정보 확인하기</a>
+              </div>
+            </div>
+
+            <div class="hero-visual" aria-hidden="true">
+              <svg
+                class="hero-visual-svg"
+                viewBox="0 0 420 220"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <defs>
+                  <linearGradient id="ivoryPanel" x1="0" y1="0" x2="420" y2="220" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#FBF8F1" />
+                    <stop offset="100%" stop-color="#EBF4F2" />
+                  </linearGradient>
+                  <linearGradient id="waveGrad" x1="0" y1="120" x2="420" y2="180" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#0B5D8F" />
+                    <stop offset="100%" stop-color="#0E7A5C" />
+                  </linearGradient>
+                </defs>
+                <rect x="0" y="0" width="420" height="220" rx="8" fill="url(#ivoryPanel)" />
+                <circle cx="340" cy="56" r="24" fill="#0E7A5C" fill-opacity="0.16" stroke="#0E7A5C" stroke-opacity="0.45" stroke-width="1.5" />
+                <rect x="28" y="30" width="96" height="10" rx="3" fill="#0B5D8F" fill-opacity="0.85" />
+                <rect x="28" y="48" width="64" height="8" rx="3" fill="#0E7A5C" fill-opacity="0.7" />
+                <path
+                  d="M0 132 C86 106, 168 148, 250 124 C318 104, 372 120, 420 108"
+                  stroke="#0D649E"
+                  stroke-opacity="0.32"
+                  stroke-width="2"
+                />
+                <path
+                  d="M0 156 C92 130, 174 172, 258 148 C326 128, 376 144, 420 132"
+                  stroke="#108A64"
+                  stroke-opacity="0.58"
+                  stroke-width="2.2"
+                />
+                <path
+                  d="M0 180 C94 152, 176 194, 260 170 C328 150, 376 166, 420 154"
+                  stroke="url(#waveGrad)"
+                  stroke-width="2.6"
+                />
+                <circle cx="148" cy="158" r="5" fill="#0B5D8F" />
+                <circle cx="260" cy="170" r="5" fill="#FBF8F1" stroke="#0E7A5C" stroke-width="2.5" />
+              </svg>
+              <div class="hero-visual-caption">
+                <span>2027 겨울 워크숍</span>
+                <span>우리호수공원</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-summary-strip" aria-label="일시 및 장소 요약">
+            <div class="hero-summary-item">
+              <span class="summary-label">날짜</span>
+              <span class="summary-value">2027년 2월 16일(금) 09:30~16:00</span>
+            </div>
+            <div class="hero-summary-item">
+              <span class="summary-label">장소</span>
+              <span class="summary-value">우리호수공원</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. 행사 소개 -->
+      <section id="about" class="section-block" aria-labelledby="about-heading">
+        <div class="container about-layout">
+          <div>
+            <p class="section-kicker">01. 행사 소개</p>
+            <h2 id="about-heading" class="section-title">함께 걷는 하루</h2>
+          </div>
+          <p class="about-prose">
+            이번 워크숍은 온담컴퍼니 전 직원이 일상 업무에서 잠시 벗어나 겨울날의 광교호수공원을 함께 걷는 자리입니다.
+            온담컴퍼니 경영지원팀이 준비한 '함께 걷는 하루'에서 동료들과 가볍게 안부를 나누고 호흡을 맞춰 보세요.
+          </p>
+        </div>
+      </section>
+
+      <!-- 3. 핵심 정보 -->
+      <section id="details" class="section-block details-section" aria-labelledby="details-heading">
+        <div class="container">
+          <div class="details-header">
+            <div>
+              <p class="section-kicker">02. 핵심 정보</p>
+              <h2 id="details-heading" class="section-title">한눈에 보는 행사 안내</h2>
+            </div>
+            <p class="details-host-note">주최 · 온담컴퍼니 경영지원팀</p>
+          </div>
+
+          <div class="details-grid">
+            <article class="detail-card">
+              <div>
+                <span class="detail-index">일정</span>
+                <h3 class="detail-label">일시</h3>
+              </div>
+              <p class="detail-value">2027년 4월 16일(금)<br />09:30~16:00</p>
+            </article>
+
+            <article class="detail-card is-blue">
+              <div>
+                <span class="detail-index">위치</span>
+                <h3 class="detail-label">장소</h3>
+              </div>
+              <p class="detail-value">광교호수공원</p>
+            </article>
+
+            <article class="detail-card">
+              <div>
+                <span class="detail-index">참여</span>
+                <h3 class="detail-label">대상</h3>
+              </div>
+              <p class="detail-value">온담컴퍼니 전 직원</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3-1. 하루 일정 -->
+      <section id="schedule" class="section-block schedule-section" aria-labelledby="schedule-heading">
+        <div class="container">
+          <div class="section-header-row">
+            <p class="section-kicker">03. 하루 일정</p>
+            <h2 id="schedule-heading" class="section-title">하루 일정</h2>
+          </div>
+
+          <div class="schedule-card">
+            <table class="schedule-table">
+              <caption class="sr-only">시간별 하루 일정</caption>
+              <thead>
+                <tr>
+                  <th scope="col">시간</th>
+                  <th scope="col">내용</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="schedule-time">09:30</td>
+                  <td class="schedule-content">집결, 출석 확인</td>
+                </tr>
+                <tr>
+                  <td class="schedule-time">10:00</td>
+                  <td class="schedule-content">여는 말씀</td>
+                </tr>
+                <tr>
+                  <td class="schedule-time">10:30</td>
+                  <td class="schedule-content">팀별 걷기 미션</td>
+                </tr>
+                <tr>
+                  <td class="schedule-time">12:00</td>
+                  <td class="schedule-content">점심 (장소 미정)</td>
+                </tr>
+                <tr>
+                  <td class="schedule-time">13:30</td>
+                  <td class="schedule-content">팀 대화 '올해 우리 팀'</td>
+                </tr>
+                <tr>
+                  <td class="schedule-time">15:00</td>
+                  <td class="schedule-content">사진 촬영, 정리</td>
+                </tr>
+                <tr>
+                  <td class="schedule-time">16:00</td>
+                  <td class="schedule-content">해산</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3-2. 오시는 곳 -->
+      <section id="location" class="section-block location-section" aria-labelledby="location-heading">
+        <div class="container">
+          <div class="section-header-row">
+            <p class="section-kicker">04. 오시는 곳</p>
+            <h2 id="location-heading" class="section-title">오시는 곳</h2>
+          </div>
+
+          <div class="location-card">
+            <dl class="location-info-list">
+              <div class="location-row">
+                <dt class="location-dt">장소</dt>
+                <dd class="location-dd">남이섬</dd>
+              </div>
+              <div class="location-row">
+                <dt class="location-dt">우천 시 안내</dt>
+                <dd class="location-dd is-undecided">미정</dd>
+              </div>
+            </dl>
+
+            <div class="location-actions">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=남이섬"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-primary"
+              >
+                지도에서 보기
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3-3. 챙겨 오세요 -->
+      <section id="checklist" class="section-block checklist-section" aria-labelledby="checklist-heading">
+        <div class="container">
+          <div class="checklist-header">
+            <div>
+              <p class="section-kicker">05. 준비물</p>
+              <h2 id="checklist-heading" class="section-title">챙겨 오세요</h2>
+            </div>
+
+            <div class="checklist-meta">
+              <p class="checklist-status" id="checklistStatus" aria-live="polite">4개 중 0개 확인</p>
+              <button type="button" class="checklist-reset-btn" id="checklistReset">초기화</button>
+            </div>
+          </div>
+
+          <ul class="checklist-grid">
+            <li class="checklist-item">
+              <label class="checklist-label">
+                <input type="checkbox" class="checklist-input" data-item-id="shoes" />
+                <span class="checklist-left">
+                  <span class="checklist-box" aria-hidden="true">
+                    <svg class="checklist-check-icon" viewBox="0 0 16 16" fill="none">
+                      <path d="M3.5 8.5L6.5 11.5L12.5 4.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="square" />
+                    </svg>
+                  </span>
+                  <span class="checklist-text">편한 운동화</span>
+                </span>
+                <span class="checklist-state-tag">확인 전</span>
+              </label>
+            </li>
+
+            <li class="checklist-item">
+              <label class="checklist-label">
+                <input type="checkbox" class="checklist-input" data-item-id="bottle" />
+                <span class="checklist-left">
+                  <span class="checklist-box" aria-hidden="true">
+                    <svg class="checklist-check-icon" viewBox="0 0 16 16" fill="none">
+                      <path d="M3.5 8.5L6.5 11.5L12.5 4.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="square" />
+                    </svg>
+                  </span>
+                  <span class="checklist-text">개인 물병</span>
+                </span>
+                <span class="checklist-state-tag">확인 전</span>
+              </label>
+            </li>
+
+            <li class="checklist-item">
+              <label class="checklist-label">
+                <input type="checkbox" class="checklist-input" data-item-id="outer" />
+                <span class="checklist-left">
+                  <span class="checklist-box" aria-hidden="true">
+                    <svg class="checklist-check-icon" viewBox="0 0 16 16" fill="none">
+                      <path d="M3.5 8.5L6.5 11.5L12.5 4.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="square" />
+                    </svg>
+                  </span>
+                  <span class="checklist-text">가벼운 겉옷</span>
+                </span>
+                <span class="checklist-state-tag">확인 전</span>
+              </label>
+            </li>
+
+            <li class="checklist-item">
+              <label class="checklist-label">
+                <input type="checkbox" class="checklist-input" data-item-id="idcard" />
+                <span class="checklist-left">
+                  <span class="checklist-box" aria-hidden="true">
+                    <svg class="checklist-check-icon" viewBox="0 0 16 16" fill="none">
+                      <path d="M3.5 8.5L6.5 11.5L12.5 4.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="square" />
+                    </svg>
+                  </span>
+                  <span class="checklist-text">사원증</span>
+                </span>
+                <span class="checklist-state-tag">확인 전</span>
+              </label>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 3-4. 신청 -->
+      <section id="apply" class="section-block apply-section" aria-labelledby="apply-heading">
+        <div class="container">
+          <div class="section-header-row">
+            <p class="section-kicker">06. 신청</p>
+            <h2 id="apply-heading" class="section-title">신청</h2>
+          </div>
+
+          <div class="apply-card">
+            <dl class="apply-info">
+              <dt class="apply-dt">신청 마감</dt>
+              <dd class="apply-dd">4월 2일(금)</dd>
+            </dl>
+
+            <div class="apply-actions">
+              <a
+                href="https://docs.google.com/forms/d/e/1FAIpQLSc2KhmOkITDcz5ftfnvTXWZRUVwsecpB2SB8OP1VPPDSm1xZA/viewform"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-primary"
+              >
+                참석 신청하기
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. 문의 -->
+      <section id="contact" class="section-block" aria-labelledby="contact-heading">
+        <div class="container">
+          <div class="contact-panel">
+            <div>
+              <p class="section-kicker">07. 문의</p>
+              <h2 id="contact-heading" class="section-title">행사 문의 안내</h2>
+              <p class="contact-note">
+                워크숍 관련 문의는 주최 부서인 온담컴퍼니 경영지원팀으로 안내되며, 세부 연락처는 현재 미정입니다.
+              </p>
+            </div>
+
+            <dl class="contact-list">
+              <div class="contact-row">
+                <dt class="contact-dt">담당 부서</dt>
+                <dd class="contact-dd">경영지원팀</dd>
+              </div>
+              <div class="contact-row">
+                <dt class="contact-dt">연락처</dt>
+                <dd class="contact-dd is-undecided">미정</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-top">
+          <p class="footer-org">온담컴퍼니 경영지원팀 · 2027 겨울 워크숍 '함께 걷는 하루'</p>
+          <a href="#top" class="footer-top-link">맨 위로 이동</a>
+        </div>
+        <p class="footer-notice">교육용 가상 행사입니다</p>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var menuBtn = document.getElementById("mobileMenuToggle");
+        var drawer = document.getElementById("mobileDrawer");
+        var navLinks = document.querySelectorAll(".nav-link, .mobile-drawer-link");
+        var sections = ["hero", "about", "details", "schedule", "location", "checklist", "apply", "contact"]
+          .map(function (id) {
+            return document.getElementById(id);
+          })
+          .filter(Boolean);
+
+        function setMenuOpen(isOpen) {
+          if (!menuBtn || !drawer) return;
+          drawer.classList.toggle("is-open", isOpen);
+          drawer.setAttribute("aria-hidden", isOpen ? "false" : "true");
+          menuBtn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+          menuBtn.textContent = isOpen ? "닫기" : "메뉴";
+        }
+
+        if (menuBtn && drawer) {
+          menuBtn.addEventListener("click", function () {
+            var isCurrentlyOpen = drawer.classList.contains("is-open");
+            setMenuOpen(!isCurrentlyOpen);
+          });
+
+          document.addEventListener("keydown", function (event) {
+            if (event.key === "Escape" && drawer.classList.contains("is-open")) {
+              setMenuOpen(false);
+              menuBtn.focus();
+            }
+          });
+        }
+
+        function setActiveLink(targetId) {
+          var navId = targetId === "apply" ? "checklist" : targetId;
+          navLinks.forEach(function (link) {
+            var href = link.getAttribute("href");
+            if (href === "#" + navId) {
+              link.classList.add("is-active");
+            } else {
+              link.classList.remove("is-active");
+            }
+          });
+        }
+
+        document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
+          anchor.addEventListener("click", function () {
+            var href = anchor.getAttribute("href");
+            if (href && href.length > 1) {
+              var id = href.slice(1);
+              if (id !== "top") {
+                setActiveLink(id);
+              } else {
+                setActiveLink("hero");
+              }
+            }
+            setMenuOpen(false);
+          });
+        });
+
+        if ("IntersectionObserver" in window && sections.length > 0) {
+          var observer = new IntersectionObserver(
+            function (entries) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  setActiveLink(entry.target.id);
+                }
+              });
+            },
+            {
+              rootMargin: "-30% 0px -55% 0px",
+              threshold: 0,
+            }
+          );
+
+          sections.forEach(function (section) {
+            observer.observe(section);
+          });
+        }
+
+        /* 챙겨 오세요 체크 목록 */
+        var STORAGE_KEY = "ondam_workshop_checklist_v1";
+        var checkboxes = document.querySelectorAll(".checklist-input");
+        var statusEl = document.getElementById("checklistStatus");
+        var resetBtn = document.getElementById("checklistReset");
+
+        function loadSavedChecklist() {
+          try {
+            var raw = window.localStorage.getItem(STORAGE_KEY);
+            return raw ? JSON.parse(raw) : {};
+          } catch (e) {
+            return {};
+          }
+        }
+
+        function saveChecklistState(state) {
+          try {
+            window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+          } catch (e) {
+            /* localStorage 미지원 환경 무시 */
+          }
+        }
+
+        function syncChecklistUI() {
+          var checkedCount = 0;
+          var state = {};
+
+          checkboxes.forEach(function (input) {
+            var label = input.closest(".checklist-label");
+            var tag = label ? label.querySelector(".checklist-state-tag") : null;
+            var itemId = input.getAttribute("data-item-id");
+
+            if (input.checked) {
+              checkedCount += 1;
+            }
+            if (itemId) {
+              state[itemId] = input.checked;
+            }
+            if (label) {
+              label.classList.toggle("is-checked", input.checked);
+            }
+            if (tag) {
+              tag.textContent = input.checked ? "준비 완료" : "확인 전";
+            }
+          });
+
+          if (statusEl) {
+            statusEl.textContent = checkboxes.length + "개 중 " + checkedCount + "개 확인";
+          }
+
+          saveChecklistState(state);
+        }
+
+        if (checkboxes.length > 0) {
+          var initialState = loadSavedChecklist();
+          checkboxes.forEach(function (input) {
+            var itemId = input.getAttribute("data-item-id");
+            if (itemId && initialState[itemId] === true) {
+              input.checked = true;
+            }
+            input.addEventListener("change", syncChecklistUI);
+          });
+          syncChecklistUI();
+        }
+
+        if (resetBtn) {
+          resetBtn.addEventListener("click", function () {
+            checkboxes.forEach(function (input) {
+              input.checked = false;
+            });
+            syncChecklistUI();
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>
